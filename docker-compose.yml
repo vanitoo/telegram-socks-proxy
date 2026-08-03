@@ -3,8 +3,12 @@ services:
     image: danted
     build: .
     restart: unless-stopped
+
     ports:
       - "1080:1080"
+
+    environment:
+      PROXY_PASSWD: "${PROXY_PASSWD}"
 
     healthcheck:
       test: ["CMD-SHELL", "nc -z 127.0.0.1 1080 || exit 1"]
@@ -12,6 +16,4 @@ services:
       timeout: 5s
       retries: 3
       start_period: 10s
-
-    environment:
-      PROXY_PASSWD: ${PROXY_PASSWD}
+      
