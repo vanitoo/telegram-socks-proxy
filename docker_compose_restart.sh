@@ -1,4 +1,4 @@
-docker compose pull
+git pull
 
 docker compose down -v
 docker compose build --no-cache
