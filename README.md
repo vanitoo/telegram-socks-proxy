@@ -34,7 +34,7 @@
 Клонируйте репозиторий:
 
 ```bash
-git clone https://github.com/vanituu/telegram-socks-proxy.git
+git clone https://github.com/vanitoo/telegram-socks-proxy.git
 cd telegram-socks-proxy
 ```
 
